@@ -1,7 +1,7 @@
 # TS Atlas (tspre)
 
 **Goal**  
-One structured place to learn TypeScript the way interviews actually test it — basic types, reading type errors, modeling data, narrowing, utility types, and typing React / Next.js code.
+One structured place to learn TypeScript the way interviews actually test it — basic types, reading type errors, modeling data, narrowing, utility types, and typing React / Next.js code....
 
 *Interview-ready scope, not mastery.* Most 2 YOE interviews test TypeScript lightly: correct basic types, reading a type error, "why use TS at all", and typing a component's props. Advanced type-level programming (conditional types, mapped types, `infer`) is intentionally left out.
 
